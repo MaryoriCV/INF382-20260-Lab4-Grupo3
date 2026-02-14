@@ -1,0 +1,7 @@
+{
+  "name": "Banco Choclito App",
+  "description": "Una aplicación bancaria moderna y segura con flujos de transferencia, pago de servicios y gestión de tarjetas.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
